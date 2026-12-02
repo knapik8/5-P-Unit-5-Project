@@ -1,6 +1,6 @@
 <!-- Unit 5 Project
 Requirements
-[  ] <div> and <span>
+[ yes ] <div> and <span>
 [  ] border:, margin:, and padding: 
 [  ] Three Images
 
@@ -21,11 +21,50 @@ Select TWO Additional Features to Add
   <meta charset="utf-8">
   <style>
 
+    body {
+      background-color: cadetblue;
+    }
+
+    h1 {
+      margin: auto ;
+      width: fit-content;
+      padding-bottom: 15px;
+      font-size: 50px;
+      font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+      letter-spacing: 2.5px;
+      color:darkblue;
+    }
+
+    .image {
+      width: 55%;
+      margin: auto;
+      display: block;
+    }
+
+    .info {
+      background: rgb(219, 235, 255);
+      width:51.75%;
+      height:200px;
+      overflow: auto;
+      margin: auto;
+      padding: 15px;
+    }
+
+    #span {
+      background-color: white;
+    }
+
   </style>
 </head>
 <body>
 
- 
+  <h1>Lorem Ipsum</h1>
+
+  <img class="image" src="https://themedialine.org/wp-content/uploads/2021/02/Israeli_Air_Force_Squadron_69._IV-e1613404689279.jpg" width="450">
+
+  <div class="info">
+  <p><span id="span">Lorem ipsum dolor sit amet consectetur adipiscing elit.</span>Lorem ipsum dolor sit amet consectetur adipiscing elit.Lorem ipsum dolor sit amet consectetur adipiscing elit.Lorem ipsum dolor sit amet consectetur adipiscing elit.Lorem ipsum dolor sit amet consectetur adipiscing elit.Lorem ipsum dolor sit amet consectetur adipiscing elit.Lorem ipsum dolor sit amet consectetur adipiscing elit.Lorem ipsum dolor sit amet consectetur adipiscing elit.Lorem ipsum dolor sit amet consectetur adipiscing elit.Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+  </div>
 
 </body>
 </html>
