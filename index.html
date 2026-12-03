@@ -2,7 +2,7 @@
 Requirements
 [ yes ] <div> and <span>
 [  ] border:, margin:, and padding: 
-[  ] Three Images
+[ yes ] Three Images
 
 Select TWO Additional Features to Add  
 [ no ] Feature 1 - Flexbox
@@ -22,17 +22,27 @@ Select TWO Additional Features to Add
   <style>
 
     body {
-      background-color: cadetblue;
+      background-image:url(https://live.staticflickr.com/5517/9216515731_7ee98f3ce8_b.jpg);
+      background-size: 100%;
     }
 
     h1 {
       margin: auto ;
       width: fit-content;
-      padding-bottom: 15px;
-      font-size: 50px;
+      padding-bottom: 20px;
+      padding-top: 15px;
+      font-size: 70px;
       font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
       letter-spacing: 2.5px;
-      color:darkblue;
+      color:rgb(118, 167, 223);
+    }
+
+    .bigbox {
+      background-color: rgb(25, 50, 83);
+      padding-bottom: 20px;
+      padding-top: 5px;
+      width: 50%;
+      margin:auto;
     }
 
     .image {
@@ -50,21 +60,52 @@ Select TWO Additional Features to Add
       padding: 15px;
     }
 
+    .picsborder {
+      width: 261px;
+      margin: auto;
+    }
+
+    .pics {
+      width: 350px;
+      margin: 15px;
+      border: 5px dashed rgb(118, 167, 223);
+    }
+
     #span {
       background-color: white;
     }
+
+    #pagedoll {
+      position: absolute; left: 80%; top: 80%
+      padding-bottom: 40px;
+    }
+
+    
 
   </style>
 </head>
 <body>
 
+<div class="bigbox">
+
   <h1>Lorem Ipsum</h1>
 
-  <img class="image" src="https://themedialine.org/wp-content/uploads/2021/02/Israeli_Air_Force_Squadron_69._IV-e1613404689279.jpg" width="450">
+  <img class="image" src="https://blog.judaicawebstore.com/wp-content/uploads/2023/12/AdobeStock_582348115-scaled.jpeg" width="450">
 
   <div class="info">
   <p><span id="span">Lorem ipsum dolor sit amet consectetur adipiscing elit.</span>Lorem ipsum dolor sit amet consectetur adipiscing elit.Lorem ipsum dolor sit amet consectetur adipiscing elit.Lorem ipsum dolor sit amet consectetur adipiscing elit.Lorem ipsum dolor sit amet consectetur adipiscing elit.Lorem ipsum dolor sit amet consectetur adipiscing elit.Lorem ipsum dolor sit amet consectetur adipiscing elit.Lorem ipsum dolor sit amet consectetur adipiscing elit.Lorem ipsum dolor sit amet consectetur adipiscing elit.Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
   </div>
+
+  <div class="picsborder">
+
+    <img class="pics" src="https://themedialine.org/wp-content/uploads/2021/02/Israeli_Air_Force_Squadron_69._IV-e1613404689279.jpg" width="200">
+
+    <img class="pics" src="https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2308/7960128/1000w_q95.jpg" width="200">
+
+  </div>
+</div>
+
+<img id=pagedoll src="https://upload.wikimedia.org/wikipedia/commons/0/01/Israeli_Air_Force_-_Coat_of_arms.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" width="220">
 
 </body>
 </html>
