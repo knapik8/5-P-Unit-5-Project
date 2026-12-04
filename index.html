@@ -1,11 +1,11 @@
 <!-- Unit 5 Project
 Requirements
 [ yes ] <div> and <span>
-[  ] border:, margin:, and padding: 
+[ yes ] border:, margin:, and padding: 
 [ yes ] Three Images
 
 Select TWO Additional Features to Add  
-[ no ] Feature 1 - Flexbox
+[ yes ] Feature 1 - Flexbox
 [ no ] Feature 2 - Flip Card
 [ no ] Feature 3 - Animation
 [ no ] Feature 4 - Linear Gradient
@@ -27,14 +27,17 @@ Select TWO Additional Features to Add
     }
 
     h1 {
-      margin: auto ;
+      margin: auto;
       width: fit-content;
       padding-bottom: 20px;
       padding-top: 15px;
       font-size: 70px;
-      font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
-      letter-spacing: 2.5px;
+      font-family:verdana;
       color:rgb(118, 167, 223);
+    }
+
+    h2 {
+      font-family: impact;
     }
 
     .bigbox {
@@ -43,9 +46,12 @@ Select TWO Additional Features to Add
       padding-top: 5px;
       width: 50%;
       margin:auto;
+      border-width: 10px;
+      border: solid rgb(1, 24, 43);
     }
 
-    .image {
+    .imageparagraph {
+      background: rgb(219, 235, 255);
       width: 55%;
       margin: auto;
       display: block;
@@ -53,22 +59,23 @@ Select TWO Additional Features to Add
 
     .info {
       background: rgb(219, 235, 255);
-      width:51.75%;
-      height:200px;
+      display: flex;
+      height: 300px;
+      justify-content: space-around;
+      align-items: center;
       overflow: auto;
-      margin: auto;
-      padding: 15px;
     }
 
     .picsborder {
-      width: 261px;
-      margin: auto;
+      width: 100%;
+      text-align: center;
     }
 
     .pics {
-      width: 350px;
-      margin: 15px;
-      border: 5px dashed rgb(118, 167, 223);
+      width: 95%;
+      margin: 5px 0px;
+      border-width: 5px;
+      border: 5px solid rgb(118, 167, 223);
     }
 
     #span {
@@ -76,8 +83,9 @@ Select TWO Additional Features to Add
     }
 
     #pagedoll {
-      position: absolute; left: 80%; top: 80%
-      padding-bottom: 40px;
+      position: fixed; 
+      right: 10px; 
+      bottom: 10px;
     }
 
     
@@ -88,12 +96,19 @@ Select TWO Additional Features to Add
 
 <div class="bigbox">
 
-  <h1>Lorem Ipsum</h1>
+  <h1>Join! The Airforces</h1>
 
-  <img class="image" src="https://blog.judaicawebstore.com/wp-content/uploads/2023/12/AdobeStock_582348115-scaled.jpeg" width="450">
+  <div class="info"> 
+  <img class="imageparagraph" src="https://tse1.mm.bing.net/th/id/OIP.6n2sHoiwLIkvCliQ4YWsMAHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" width="450" height=490>
 
-  <div class="info">
-  <p><span id="span">Lorem ipsum dolor sit amet consectetur adipiscing elit.</span>Lorem ipsum dolor sit amet consectetur adipiscing elit.Lorem ipsum dolor sit amet consectetur adipiscing elit.Lorem ipsum dolor sit amet consectetur adipiscing elit.Lorem ipsum dolor sit amet consectetur adipiscing elit.Lorem ipsum dolor sit amet consectetur adipiscing elit.Lorem ipsum dolor sit amet consectetur adipiscing elit.Lorem ipsum dolor sit amet consectetur adipiscing elit.Lorem ipsum dolor sit amet consectetur adipiscing elit.Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+  <div class="imageparagraph">
+  <h2>THE IAF</h2>
+  <p>The <span id="span">Israeli Air Force (IAF)</span> was established in 1948, based on the structure of the British Air Force. At the time it consisted of a small number of servicemembers who brought with them a collection of valuable skills and capabilities, as well as a limited number of aircraft. <br>
+  The <span id="span">IAF</span> has played a key role in almost all IDF activities in one way or another since Israel’s establishment. It has intercepted enemy aircraft, provided ground, artillery and naval forces with aerial support, supported with mission-critical intelligence, and conducted strikes for the purpose of defense within and beyond Israel’s borders. <br>
+  Today, it is often due to the <span id="span">IAF’s</span> aerial superiority and advancement that its squadrons are able to conduct a large portion of the IDF’s operational activities, minimizing the risk to ground forces without compromising on accuracy or capabilities. Utilizing its resources and capable personnel, the <span id="span">IAF</span> defends Israel’s civilians and sovereignty, rescues personnel from active combat scenarios, and provides humanitarian aid to countries worldwide. <br>
+  The <span id="span">IAF</span> continues to develop in all fields and is developing and integrating new aircraft, RPAs and various technological means into its ranks at all times.
+</p>
+  </div>
   </div>
 
   <div class="picsborder">
