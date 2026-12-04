@@ -7,7 +7,7 @@ Requirements
 Select TWO Additional Features to Add  
 [ yes ] Feature 1 - Flexbox
 [ no ] Feature 2 - Flip Card
-[ no ] Feature 3 - Animation
+[ yes ] Feature 3 - Animation
 [ no ] Feature 4 - Linear Gradient
 [ no ] Feature 5 - Use <details> and <summary>
 -->
@@ -22,8 +22,8 @@ Select TWO Additional Features to Add
   <style>
 
     body {
-      background-image:url(https://live.staticflickr.com/5517/9216515731_7ee98f3ce8_b.jpg);
-      background-size: 100%;
+      background-image:url(https://static.vecteezy.com/system/resources/previews/066/568/406/non_2x/elegant-navy-blue-and-light-blue-plaid-pattern-perfect-for-textile-design-apparel-or-website-backgrounds-vector.jpg);
+      background-size: cover;
     }
 
     h1 {
@@ -32,12 +32,12 @@ Select TWO Additional Features to Add
       padding-bottom: 20px;
       padding-top: 15px;
       font-size: 70px;
-      font-family:verdana;
-      color:rgb(118, 167, 223);
+      font-family:arial;
+      color:rgb(98, 169, 255);
     }
 
     h2 {
-      font-family: impact;
+      font-family: arial;
     }
 
     .bigbox {
@@ -51,14 +51,14 @@ Select TWO Additional Features to Add
     }
 
     .imageparagraph {
-      background: rgb(219, 235, 255);
+      background: rgb(162, 198, 240);
       width: 55%;
       margin: auto;
       display: block;
     }
 
     .info {
-      background: rgb(219, 235, 255);
+      background: rgb(155, 193, 236);
       display: flex;
       height: 300px;
       justify-content: space-around;
@@ -79,7 +79,7 @@ Select TWO Additional Features to Add
     }
 
     #span {
-      background-color: white;
+      background-color: rgb(217, 234, 255);
     }
 
     #pagedoll {
@@ -88,7 +88,30 @@ Select TWO Additional Features to Add
       bottom: 10px;
     }
 
-    
+    h3 {
+      color:rgb(98, 169, 255);
+      font-size: 50px;
+      padding-left: 20px;
+      overflow: hidden;
+      border-right: .15em solid rgb(217, 234, 255);
+      white-space: nowrap;
+      margin: 0 auto
+      letter-spacing: .15em;
+      animation: 
+      typing 3.5s steps(40, end),
+      blink-caret .75s step-end infinite;
+    }
+
+    @keyframes typing {
+    from { width: 0 }
+    to { width: 100% }
+    }
+
+
+    @keyframes blink-caret {
+    from, to { border-color: transparent }
+    50% { border-color: black; }
+    }
 
   </style>
 </head>
@@ -96,14 +119,14 @@ Select TWO Additional Features to Add
 
 <div class="bigbox">
 
-  <h1>Join! The Airforces</h1>
+  <h1><strong>JOIN! The Air Forces</strong></h1>
 
   <div class="info"> 
-  <img class="imageparagraph" src="https://tse1.mm.bing.net/th/id/OIP.6n2sHoiwLIkvCliQ4YWsMAHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" width="450" height=490>
+  <img class="imageparagraph" src="https://cdn.i24news.tv/uploads/c4/fe/87/1d/44/8e/2b/d4/a7/3c/bf/18/20/33/b0/d0/c4fe871d448e2bd4a73cbf182033b0d0.jpg?width=996" width="450" height=490 style="padding-right:10px;">
 
   <div class="imageparagraph">
-  <h2>THE IAF</h2>
-  <p>The <span id="span">Israeli Air Force (IAF)</span> was established in 1948, based on the structure of the British Air Force. At the time it consisted of a small number of servicemembers who brought with them a collection of valuable skills and capabilities, as well as a limited number of aircraft. <br>
+  <h2><strong>THE IAF</strong></h2>
+  <p style="padding-right:10px;">The <span id="span">Israeli Air Force (IAF)</span> was established in 1948, based on the structure of the British Air Force. At the time it consisted of a small number of servicemembers who brought with them a collection of valuable skills and capabilities, as well as a limited number of aircraft. <br>
   The <span id="span">IAF</span> has played a key role in almost all IDF activities in one way or another since Israel’s establishment. It has intercepted enemy aircraft, provided ground, artillery and naval forces with aerial support, supported with mission-critical intelligence, and conducted strikes for the purpose of defense within and beyond Israel’s borders. <br>
   Today, it is often due to the <span id="span">IAF’s</span> aerial superiority and advancement that its squadrons are able to conduct a large portion of the IDF’s operational activities, minimizing the risk to ground forces without compromising on accuracy or capabilities. Utilizing its resources and capable personnel, the <span id="span">IAF</span> defends Israel’s civilians and sovereignty, rescues personnel from active combat scenarios, and provides humanitarian aid to countries worldwide. <br>
   The <span id="span">IAF</span> continues to develop in all fields and is developing and integrating new aircraft, RPAs and various technological means into its ranks at all times.
@@ -111,11 +134,13 @@ Select TWO Additional Features to Add
   </div>
   </div>
 
+  <h3>הטובים לטסים</h3>
+
   <div class="picsborder">
 
     <img class="pics" src="https://themedialine.org/wp-content/uploads/2021/02/Israeli_Air_Force_Squadron_69._IV-e1613404689279.jpg" width="200">
 
-    <img class="pics" src="https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2308/7960128/1000w_q95.jpg" width="200">
+    <img class="pics" src="https://www.israeltoday.co.il/wp-content/uploads/2025/12/%D7%97%D7%94%D7%903-1320x880-1.jpeg" width="200">
 
   </div>
 </div>
